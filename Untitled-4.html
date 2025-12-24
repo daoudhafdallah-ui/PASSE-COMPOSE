@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fiche: Passé Composé A1-A2</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .container {
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+            margin-bottom: 30px;
+        }
+        
+        header {
+            background: linear-gradient(to right, #4a6fa5, #2c3e50);
+            color: white;
+            padding: 25px;
+            text-align: center;
+            border-bottom: 5px solid #e74c3c;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            font-weight: 300;
+        }
+        
+        .nav-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            background-color: #34495e;
+            border-bottom: 1px solid #2c3e50;
+        }
+        
+        .tab {
+            padding: 15px 25px;
+            color: white;
+            cursor: pointer;
+            font-weight: 500;
+            transition: all 0.3s;
+            border-right: 1px solid rgba(255, 255, 255, 0.1);
+            flex-grow: 1;
+            text-align: center;
+        }
+        
+        .tab:hover {
+            background-color: #3d566e;
+        }
+        
+        .tab.active {
+            background-color: #e74c3c;
+        }
+        
+        .content-section {
+            padding: 30px;
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .content-section.active {
+            display: block;
+        }
+        
+        h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #e74c3c;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        h2 i {
+            color: #e74c3c;
+        }
+        
+        h3 {
+            color: #4a6fa5;
+            margin: 20px 0 10px;
+            padding-left: 10px;
+            border-left: 4px solid #3498db;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            padding-left: 10px;
+        }
+        
+        .example {
+            background-color: #f8f9fa;
+            border-left: 4px solid #3498db;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        .example p {
+            margin-bottom: 5px;
+            padding-left: 0;
+        }
+        
+        .example-translation {
+            color: #666;
+            font-style: italic;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+        }
+        
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        th {
+            background-color: #4a6fa5;
+            color: white;
+            font-weight: 600;
+        }
+        
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        
+        tr:hover {
+            background-color: #f1f7fd;
+        }
+        
+        .highlight {
+            background-color: #fff9e6;
+            padding: 3px 6px;
+            border-radius: 4px;
+            font-weight: 600;
+            color: #d35400;
+        }
+        
+        .verb-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 10px;
+            margin: 20px 0;
+        }
+        
+        .verb-item {
+            background-color: #f1f7fd;
+            padding: 12px;
+            border-radius: 8px;
+            border-left: 4px solid #3498db;
+        }
+        
+        .verb-item.irregular {
+            border-left-color: #e74c3c;
+        }
+        
+        .verb-item.regular {
+            border-left-color: #2ecc71;
+        }
+        
+        .verb-item span {
+            display: block;
+        }
+        
+        .verb-item .verb {
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        
+        .verb-item .participle {
+            color: #4a6fa5;
+        }
+        
+        .accordion {
+            margin: 20px 0;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        
+        .accordion-header {
+            background-color: #f8f9fa;
+            padding: 15px 20px;
+            cursor: pointer;
+            font-weight: 600;
+            color: #2c3e50;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background-color 0.3s;
+        }
+        
+        .accordion-header:hover {
+            background-color: #e9ecef;
+        }
+        
+        .accordion-header.active {
+            background-color: #e3f2fd;
+        }
+        
+        .accordion-content {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+        }
+        
+        .accordion-content.active {
+            padding: 20px;
+            max-height: 1000px;
+        }
+        
+        .verb-conjugation {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin: 20px 0;
+        }
+        
+        .conjugation-item {
+            background-color: #f8f9fa;
+            padding: 12px;
+            border-radius: 6px;
+            border-left: 3px solid #4a6fa5;
+        }
+        
+        .conjugation-subject {
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        
+        .conjugation-verb {
+            color: #4a6fa5;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+            font-size: 0.9rem;
+            border-top: 1px solid #eee;
+            margin-top: 30px;
+        }
+        
+        .practice-section {
+            background-color: #f8f9fa;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 30px 0;
+        }
+        
+        .practice-question {
+            margin-bottom: 20px;
+        }
+        
+        .practice-options {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 10px;
+        }
+        
+        .practice-option {
+            padding: 10px 15px;
+            background-color: #e3f2fd;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        
+        .practice-option:hover {
+            background-color: #bbdefb;
+        }
+        
+        .practice-option.selected {
+            background-color: #4a6fa5;
+            color: white;
+        }
+        
+        .practice-result {
+            margin-top: 10px;
+            font-weight: bold;
+            display: none;
+        }
+        
+        .practice-result.correct {
+            color: #2ecc71;
+        }
+        
+        .practice-result.incorrect {
+            color: #e74c3c;
+        }
+        
+        .check-answer {
+            background-color: #4a6fa5;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            margin-top: 10px;
+            transition: background-color 0.3s;
+        }
+        
+        .check-answer:hover {
+            background-color: #3a5a80;
+        }
+        
+        .print-btn {
+            background-color: #2ecc71;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            margin-top: 20px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-left: auto;
+        }
+        
+        .print-btn:hover {
+            background-color: #27ae60;
+        }
+        
+        @media (max-width: 768px) {
+            .nav-tabs {
+                flex-direction: column;
+            }
+            
+            .verb-list {
+                grid-template-columns: 1fr;
+            }
+            
+            .verb-conjugation {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 1.8rem;
+            }
+            
+            .content-section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>FICHE: PASSÉ COMPOSÉ A1-A2</h1>
+            <div class="subtitle">Le passé composé en français - Formation, utilisation et exercices</div>
+        </header>
+        
+        <div class="nav-tabs">
+            <div class="tab active" data-tab="introduction">Introduction</div>
+            <div class="tab" data-tab="formation">Formation</div>
+            <div class="tab" data-tab="auxiliaires">Auxiliaires</div>
+            <div class="tab" data-tab="accord">Accord</div>
+            <div class="tab" data-tab="negation">Négation</div>
+            <div class="tab" data-tab="participes">Participes passés</div>
+        </div>
+        
+        <div class="content-section active" id="introduction">
+            <h2><i class="fas fa-info-circle"></i> Introduction</h2>
+            
+            <p><span class="highlight">Le passé composé</span> exprime une action achevée au moment où l'on parle :</p>
+            
+            <div class="example">
+                <p><strong>J'ai fini mes devoirs de mathématiques.</strong></p>
+                <p class="example-translation">(He terminado mis deberes de matemáticas.)</p>
+            </div>
+            
+            <p>Il exprime aussi une action terminée dans le passé, soit un événement récent soit un fait coupé du présent :</p>
+            
+            <div class="example">
+                <p><strong>L'été dernier, je suis allé en Grèce.</strong></p>
+                <p class="example-translation">(El verano pasado, fui a Grecia.)</p>
+                
+                <p><strong>Hier, j'ai mangé au restaurant avec ma sœur.</strong></p>
+                <p class="example-translation">(Ayer, comí en el restaurante con mi hermana.)</p>
+                
+                <p><strong>Napoléon est né en Corse.</strong></p>
+                <p class="example-translation">(Napoleón nació en Córcega.)</p>
+            </div>
+            
+            <p>En espagnol on peut le traduire par deux temps verbaux différents (pretérito perfecto y pretérito indefinido) :</p>
+            
+            <div class="example">
+                <p><strong>J'ai acheté le pain = He comprado el pan ou compré el pan.</strong></p>
+            </div>
+        </div>
+        
+        <div class="content-section" id="formation">
+            <h2><i class="fas fa-cogs"></i> Formation</h2>
+            
+            <p>Le passé composé se forme avec :</p>
+            <p><span class="highlight">Auxiliaire (être ou avoir) au présent + participe passé</span></p>
+            
+            <div class="example">
+                <p><strong>J'ai parlé avec ma tante.</strong></p>
+                <p class="example-translation">(He hablado con mi tía.)</p>
+                
+                <p><strong>Nous sommes partis de bonne heure.</strong></p>
+                <p class="example-translation">(Salimos temprano.)</p>
+            </div>
+            
+            <div class="verb-conjugation">
+                <div class="conjugation-item">
+                    <div class="conjugation-subject">J'</div>
+                    <div class="conjugation-verb">ai parlé</div>
+                </div>
+                <div class="conjugation-item">
+                    <div class="conjugation-subject">Tu</div>
+                    <div class="conjugation-verb">as parlé</div>
+                </div>
+                <div class="conjugation-item">
+                    <div class="conjugation-subject">Il/Elle</div>
+                    <div class="conjugation-verb">a parlé</div>
+                </div>
+                <div class="conjugation-item">
+                    <div class="conjugation-subject">Nous</div>
+                    <div class="conjugation-verb">avons parlé</div>
+                </div>
+                <div class="conjugation-item">
+                    <div class="conjugation-subject">Vous</div>
+                    <div class="conjugation-verb">avez parlé</div>
+                </div>
+                <div class="conjugation-item">
+                    <div class="conjugation-subject">Ils/Elles</div>
+                    <div class="conjugation-verb">ont parlé</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="content-section" id="auxiliaires">
+            <h2><i class="fas fa-exchange-alt"></i> Auxiliaires</h2>
+            
+            <h3>Quel auxiliaire doit-on employer ?</h3>
+            <p>On utilise toujours <span class="highlight">avoir</span> sauf pour les verbes que l'on conjugue avec <span class="highlight">être</span>.</p>
+            
+            <div class="accordion">
+                <div class="accordion-header">
+                    <span>On utilise être avec :</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="accordion-content">
+                    <p>1. Les verbes pronominaux (se promener, se marier, se souvenir, se laver, se coucher, se lever, se couper, etc.)</p>
+                    
+                    <p>2. Avec la liste suivante :</p>
+                    
+                    <div class="verb-list">
+                        <div class="verb-item">Aller</div>
+                        <div class="verb-item">Venir</div>
+                        <div class="verb-item">Arriver</div>
+                        <div class="verb-item">Partir</div>
+                        <div class="verb-item">Retourner</div>
+                        <div class="verb-item">Entrer*</div>
+                        <div class="verb-item">Sortir*</div>
+                        <div class="verb-item">Rester</div>
+                        <div class="verb-item">Descendre*</div>
+                        <div class="verb-item">Passer*</div>
+                        <div class="verb-item">Tomber</div>
+                        <div class="verb-item">Monter*</div>
+                        <div class="verb-item">Devenir</div>
+                        <div class="verb-item">Mourir</div>
+                        <div class="verb-item">Naître</div>
+                    </div>
+                    
+                    <p>* Ces verbes peuvent aussi se conjuguer avec avoir dans certains cas.</p>
+                    
+                    <p>3. Et leurs composés (revenir, repartir, rentrer, ressortir, remonter, redescendre, repasser, parvenir, intervenir, etc.).</p>
+                </div>
+            </div>
+            
+            <div class="accordion">
+                <div class="accordion-header">
+                    <span>On utilise avoir avec :</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="accordion-content">
+                    <p>1. Le reste des verbes.</p>
+                    <p>2. Les auxiliaires avoir et être eux-mêmes.</p>
+                    
+                    <h4>Exemples avec avoir :</h4>
+                    <div class="example">
+                        <p><strong>Tu as dîné ? Oui, j'ai mangé un peu de fromage.</strong></p>
+                        <p><strong>As-tu vu le dernier film de Luc Besson ? Je ne l'ai pas encore vu.</strong></p>
+                        <p><strong>Mes grands-parents m'ont écrit une lettre pour mon anniversaire.</strong></p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="accordion">
+                <div class="accordion-header">
+                    <span>Verbes qui peuvent utiliser être ou avoir</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="accordion-content">
+                    <p>Cinq verbes de la liste peuvent se conjuguer avec être ou avec avoir :</p>
+                    
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Verbe</th>
+                                <th>Avec être</th>
+                                <th>Avec avoir</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Monter</strong></td>
+                                <td>Elle est montée au cinquième étage.</td>
+                                <td>Elle a monté les valises à sa chambre.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Descendre</strong></td>
+                                <td>Vous êtes descendus dans le sud ce week-end ?</td>
+                                <td>Vous avez descendu les photos de l'armoire ?</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Sortir</strong></td>
+                                <td>Nous sommes sorties à dix heures de la pharmacie.</td>
+                                <td>Nous avons sorti le chien ce matin.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Entrer</strong></td>
+                                <td>Es-tu rentrée de bonne heure hier soir ?</td>
+                                <td>As-tu rentré la voiture au garage ?</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Passer</strong></td>
+                                <td>Nous sommes passés par Lyon hier.</td>
+                                <td>Nous avons passé de bonnes vacances à Lyon.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    
+                    <p class="highlight">Quand ces verbes sont suivis d'un complément d'objet direct, on emploie l'auxiliaire avoir.</p>
+                </div>
+            </div>
+            
+            <div class="practice-section">
+                <h3>Exercice : Choisir l'auxiliaire correct</h3>
+                <div class="practice-question">
+                    <p>1. Hier, nous _____ (aller) au cinéma.</p>
+                    <div class="practice-options">
+                        <div class="practice-option" data-correct="true">sommes allés</div>
+                        <div class="practice-option">avons allés</div>
+                        <div class="practice-option">sommes allé</div>
+                    </div>
+                    <div class="practice-result"></div>
+                </div>
+                
+                <div class="practice-question">
+                    <p>2. Elle _____ (manger) une pomme ce matin.</p>
+                    <div class="practice-options">
+                        <div class="practice-option">est mangé</div>
+                        <div class="practice-option" data-correct="true">a mangé</div>
+                        <div class="practice-option">a mangée</div>
+                    </div>
+                    <div class="practice-result"></div>
+                </div>
+                
+                <div class="practice-question">
+                    <p>3. Ils _____ (se laver) les mains avant le déjeuner.</p>
+                    <div class="practice-options">
+                        <div class="practice-option">ont lavé</div>
+                        <div class="practice-option">s'ont lavés</div>
+                        <div class="practice-option" data-correct="true">se sont lavés</div>
+                    </div>
+                    <div class="practice-result"></div>
+                </div>
+                
+                <button class="check-answer" id="checkAuxiliary">Vérifier les réponses</button>
+            </div>
+        </div>
+        
+        <div class="content-section" id="accord">
+            <h2><i class="fas fa-balance-scale"></i> Accord du participe passé</h2>
+            
+            <div class="accordion">
+                <div class="accordion-header active">
+                    <span>Accord avec l'auxiliaire être</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="accordion-content active">
+                    <p>Il y a accord du participe passé avec le sujet du verbe quand l'auxiliaire est le verbe <span class="highlight">ÊTRE</span>.</p>
+                    
+                    <div class="example">
+                        <p><strong>Elle est sortie à cinq heures et elle est rentrée à dix heures.</strong></p>
+                        <p><strong>Nous sommes devenus de grands hommes.</strong></p>
+                        <p><strong>Vous vous êtes lavés ?</strong></p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="accordion">
+                <div class="accordion-header">
+                    <span>Accord avec l'auxiliaire avoir</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="accordion-content">
+                    <p>Avec l'auxiliaire <span class="highlight">AVOIR</span>, on fait seulement l'accord avec le complément d'objet quand celui-ci est placé avant le verbe.</p>
+                    
+                    <div class="example">
+                        <p><strong>Les fleurs que j'ai achetées hier sont sur la table.</strong></p>
+                        <p class="example-translation">(achetées s'accorde avec "fleurs" qui est placé avant)</p>
+                        
+                        <p><strong>Ses parents, il les a aimés.</strong></p>
+                        <p class="example-translation">(aimés s'accorde avec "les" qui représente "ses parents")</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="accordion">
+                <div class="accordion-header">
+                    <span>Accord avec les verbes pronominaux</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="accordion-content">
+                    <p>On conjugue les verbes pronominaux avec l'auxiliaire <span class="highlight">être</span> mais on ne fait pas toujours l'accord avec le sujet.</p>
+                    
+                    <div class="example">
+                        <p><strong>Nous nous sommes écrit.</strong> (pas d'accord)</p>
+                        <p><strong>Elle se l'est acheté.</strong> (pas d'accord)</p>
+                    </div>
+                    
+                    <p>On fait l'accord du participe passé avec le sujet quand le pronom est le complément d'objet.</p>
+                    
+                    <div class="example">
+                        <p><strong>Elles se sont lavées.</strong> (accord avec "elles")</p>
+                        <p><strong>Elles se sont lavé les cheveux.</strong> (pas d'accord, "les cheveux" est COD placé après)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="content-section" id="negation">
+            <h2><i class="fas fa-ban"></i> La négation</h2>
+            
+            <p>Pour faire la négation, on place le deuxième élément entre l'auxiliaire et le participe passé, sauf pour <span class="highlight">personne</span> et <span class="highlight">aucun</span> qui sont placés après.</p>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Négation</th>
+                        <th>Exemple</th>
+                        <th>Traduction</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>NE...PAS</strong></td>
+                        <td>Je n'ai pas étudié.<br>Je ne suis pas née en Angleterre.</td>
+                        <td>No he estudiado.<br>No nací en Inglaterra.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>NE...RIEN</strong></td>
+                        <td>Il n'a rien fait ce soir.<br>Nous n'avons rien mangé.</td>
+                        <td>No ha hecho nada esta noche.<br>No hemos comido nada.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>NE...JAMAIS</strong></td>
+                        <td>Tu n'es jamais allé à Paris.<br>Vous n'avez jamais fumé.</td>
+                        <td>Nunca has ido a París.<br>Nunca han fumado.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>NE...PERSONNE</strong></td>
+                        <td>Elle n'a vu personne dans la salle.<br>Il n'a aidé personne.</td>
+                        <td>No ha visto a nadie en la sala.<br>No ha ayudado a nadie.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <div class="content-section" id="participes">
+            <h2><i class="fas fa-list-ul"></i> Participes passés</h2>
+            
+            <h3>Formation des participes passés</h3>
+            <p>Certains participes passés sont réguliers et d'autres irréguliers.</p>
+            
+            <div class="verb-list">
+                <div class="verb-item regular">
+                    <span class="verb">Verbes en -er</span>
+                    <span class="participle">→ -é</span>
+                    <span>allé, aimé, acheté, mangé, regardé, entré, passé, arrivé, lavé, etc.</span>
+                </div>
+                
+                <div class="verb-item regular">
+                    <span class="verb">Verbes du 2ème groupe (-ir)</span>
+                    <span class="participle">→ -i</span>
+                    <span>fini, choisi, jauni, rougi, réussi, grandi, grossi, etc.</span>
+                </div>
+                
+                <div class="verb-item irregular">
+                    <span class="verb">Autres verbes</span>
+                    <span class="participle">→ irréguliers</span>
+                    <span>Voir liste ci-dessous</span>
+                </div>
+            </div>
+            
+            <h3>Liste de participes passés irréguliers fréquents</h3>
+            
+            <div class="verb-list">
+                <div class="verb-item irregular">
+                    <span class="verb">Avoir</span>
+                    <span class="participle">eu</span>
+                </div>
+                <div class="verb-item irregular">
+                    <span class="verb">Voir</span>
+                    <span class="participle">vu</span>
+                </div>
+                <div class="verb-item irregular">
+                    <span class="verb">Boire</span>
+                    <span class="participle">bu</span>
+                </div>
+                <div class="verb-item irregular">
+                    <span class="verb">Prendre</span>
+                    <span class="participle">pris</span>
+                </div>
+                <div class="verb-item irregular">
+                    <span class="verb">Apprendre</span>
+                    <span class="participle">appris</span>
+                </div>
+                <div class="verb-item irregular">
+                    <span class="verb">Comprendre</span>
+                    <span class="participle">compris</span>
+                </div>
+                <div class="verb-item irregular">
+                    <span class="verb">Mettre</span>
+                    <span class="participle">mis</span>
+                </div>
+                <div class="verb-item irregular">
+                    <span class="verb">Dire</span>
+                    <span class="participle">dit</span>
+                </div>
+                <div class="verb-item irregular">
+                    <span class="verb">Écrire</span>
+                    <span class="participle">écrit</span>
+                </div>
+                <div class="verb-item irregular">
+                    <span class="verb">Vouloir</span>
+                    <span class="participle">voulu</span>
+                </div>
+                <div class="verb-item irregular">
+                    <span class="verb">Pouvoir</span>
+                    <span class="participle">pu</span>
+                </div>
+                <div class="verb-item irregular">
+                    <span class="verb">Devoir</span>
+                    <span class="participle">dû</span>
+                </div>
+                <div class="verb-item irregular">
+                    <span class="verb">Savoir</span>
+                    <span class="participle">su</span>
+                </div>
+                <div class="verb-item irregular">
+                    <span class="verb">Faire</span>
+                    <span class="participle">fait</span>
+                </div>
+                <div class="verb-item irregular">
+                    <span class="verb">Venir</span>
+                    <span class="participle">venu</span>
+                </div>
+                <div class="verb-item irregular">
+                    <span class="verb">Recevoir</span>
+                    <span class="participle">reçu</span>
+                </div>
+                <div class="verb-item irregular">
+                    <span class="verb">Vivre</span>
+                    <span class="participle">vécu</span>
+                </div>
+                <div class="verb-item irregular">
+                    <span class="verb">Ouvrir</span>
+                    <span class="participle">ouvert</span>
+                </div>
+                <div class="verb-item irregular">
+                    <span class="verb">Découvrir</span>
+                    <span class="participle">découvert</span>
+                </div>
+                <div class="verb-item irregular">
+                    <span class="verb">Craindre</span>
+                    <span class="participle">craint</span>
+                </div>
+            </div>
+            
+            <div class="practice-section">
+                <h3>Exercice : Trouver le participe passé</h3>
+                <div class="practice-question">
+                    <p>1. Le participe passé du verbe "prendre" est :</p>
+                    <div class="practice-options">
+                        <div class="practice-option" data-correct="true">pris</div>
+                        <div class="practice-option">prendu</div>
+                        <div class="practice-option">prenu</div>
+                    </div>
+                    <div class="practice-result"></div>
+                </div>
+                
+                <div class="practice-question">
+                    <p>2. Le participe passé du verbe "écrire" est :</p>
+                    <div class="practice-options">
+                        <div class="practice-option">écrivé</div>
+                        <div class="practice-option" data-correct="true">écrit</div>
+                        <div class="practice-option">écris</div>
+                    </div>
+                    <div class="practice-result"></div>
+                </div>
+                
+                <div class="practice-question">
+                    <p>3. Le participe passé du verbe "vouloir" est :</p>
+                    <div class="practice-options">
+                        <div class="practice-option">voulé</div>
+                        <div class="practice-option">voulu</div>
+                        <div class="practice-option" data-correct="true">voulu</div>
+                    </div>
+                    <div class="practice-result"></div>
+                </div>
+                
+                <button class="check-answer" id="checkParticiples">Vérifier les réponses</button>
+            </div>
+        </div>
+        
+        <button class="print-btn" id="printBtn">
+            <i class="fas fa-print"></i> Imprimer cette fiche
+        </button>
+        
+        <footer>
+            <p>Juan A. Ortiz Cantos - EOI ESTEPONA</p>
+            <p>Source originale: juantortiz.wikispaces.com</p>
+            <p>Fiche interactive créée à partir du document PDF</p>
+        </footer>
+    </div>
+
+    <script>
+        // Navigation entre les onglets
+        document.querySelectorAll('.tab').forEach(tab => {
+            tab.addEventListener('click', function() {
+                // Retirer la classe active de tous les onglets et sections
+                document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+                document.querySelectorAll('.content-section').forEach(s => s.classList.remove('active'));
+                
+                // Activer l'onglet cliqué
+                this.classList.add('active');
+                
+                // Afficher la section correspondante
+                const tabId = this.getAttribute('data-tab');
+                document.getElementById(tabId).classList.add('active');
+            });
+        });
+        
+        // Accordéon
+        document.querySelectorAll('.accordion-header').forEach(header => {
+            header.addEventListener('click', function() {
+                this.classList.toggle('active');
+                const content = this.nextElementSibling;
+                content.classList.toggle('active');
+                
+                // Animer l'icône
+                const icon = this.querySelector('i');
+                if (this.classList.contains('active')) {
+                    icon.classList.remove('fa-chevron-down');
+                    icon.classList.add('fa-chevron-up');
+                } else {
+                    icon.classList.remove('fa-chevron-up');
+                    icon.classList.add('fa-chevron-down');
+                }
+            });
+        });
+        
+        // Exercices - Sélection des options
+        document.querySelectorAll('.practice-option').forEach(option => {
+            option.addEventListener('click', function() {
+                // Retirer la sélection des autres options dans la même question
+                const parentQuestion = this.closest('.practice-question');
+                parentQuestion.querySelectorAll('.practice-option').forEach(opt => {
+                    opt.classList.remove('selected');
+                });
+                
+                // Sélectionner cette option
+                this.classList.add('selected');
+            });
+        });
+        
+        // Vérifier les réponses pour les auxiliaires
+        document.getElementById('checkAux
